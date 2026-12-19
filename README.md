@@ -66,6 +66,6 @@ make data-driven workforce decisions.
 
 ## 👤 Author
 **Nikhil Pore**
-[LinkedIn](linkedin.com/in/nikhil-pore-a914562a7). | [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/nikhil-pore-a914562a7) | [GitHub](https://github.com/NIKHIL-6031)
 
 ⭐ If you found this project useful, please star the repo!
