@@ -2,7 +2,7 @@
 
 **Workforce Performance & Attrition Insights**
 
-![Dashboard Overview](screenshots/dashboard_overview.png)
+![Dashboard Overview](screenshots/Dashboard_Overview.png)
 
 ## 📌 Project Overview
 This Power BI dashboard analyzes employee data to help HR teams understand
